@@ -1,0 +1,16 @@
+{
+	"compatibility_date": "2025-10-08",
+	"main": "src/index.ts",
+	"name": "accounts",
+	"upload_source_maps": true,
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_id": "90138bb6-4d75-4206-a03e-2a5b276d85b5",
+			"database_name": "shadowcounts"
+		}
+	],
+	"observability": {
+		"enabled": true
+	}
+}
